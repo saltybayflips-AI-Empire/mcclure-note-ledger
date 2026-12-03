@@ -40,7 +40,7 @@
       "lenderDetailsHeldBy": "Mercury (entered by the lender directly through Mercury's payee portal; no account or routing numbers are stored in this repository)"
     }
   },
-  "confirmedThrough": 4,
+  "confirmedThrough": 5,
   "exceptions": [
     {
       "n": 1,
@@ -53,6 +53,6 @@
       "receivedOn": "2026-11-02"
     }
   ],
-  "asOf": "2026-11-03",
+  "asOf": "2026-12-03",
   "updatedBy": "Khalil Giawashi"
 }
